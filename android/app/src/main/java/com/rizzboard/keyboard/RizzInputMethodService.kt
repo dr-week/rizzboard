@@ -64,12 +64,12 @@ class RizzInputMethodService : InputMethodService() {
             cacheMode = WebSettings.LOAD_DEFAULT
         }
 
-        // Attach native bridge
+        // Attach native bridge & WebViewClient
+        wv.webViewClient = android.webkit.WebViewClient()
         wv.addJavascriptInterface(RizzNativeBridge(this), "Android")
 
-        // Load OTA-cached UI if available, otherwise bundled local Zuari build
-        wv.loadUrl(OtaUiUpdater.getUiEntryUrl(this))
-        OtaUiUpdater.checkForUpdatesAsync(this)
+        // Load verified bundled Zuari UI build
+        wv.loadUrl("file:///android_asset/ui/index.html")
 
         setupHybridObservers()
         return wv
