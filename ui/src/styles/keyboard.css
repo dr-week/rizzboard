@@ -154,3 +154,21 @@
   background: #6366f1 !important;
   color: #ffffff !important;
 }
+
+/* Bento Glassmorphism */
+.rizz-app[data-theme="slate"] {
+  background: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.18), transparent 45%),
+              radial-gradient(circle at 85% 90%, rgba(236, 72, 153, 0.15), transparent 45%),
+              #121318;
+}
+
+.rizz-app[data-theme="slate"] .key-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.rizz-app[data-theme="slate"] .key-btn.special {
+  background: rgba(255, 255, 255, 0.14);
+}
