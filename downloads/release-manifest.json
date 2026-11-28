@@ -1,0 +1,16 @@
+{
+  "version": "1.2.2",
+  "builtAt": "2026-11-28T13:19:37.983Z",
+  "apk": {
+    "fileName": "rizzboard-v1.2.2-release.apk",
+    "url": "./downloads/rizzboard-v1.2.2-release.apk",
+    "sizeFormatted": "1.46 MB",
+    "sha256": "8f28eda8612b04af980cdb07eeecb3db38b7415edecbb5ad5ceb43e1e354a4a8"
+  },
+  "extension": {
+    "fileName": "rizzboard-extension-v1.2.2.zip",
+    "url": "./downloads/rizzboard-extension-v1.2.2.zip",
+    "sizeFormatted": "19.5 KB",
+    "sha256": "3b09f8c1fb326f007d1132019e8668e7decc7bcaa16eb2c3217d0542e4716e54"
+  }
+}
